@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume master</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="./style.css">
+<body>
+
+<div class="topbar d-flex justify-content-between flex-column flex-md-row">
+<div class="contact-details">
+<a href=""><i class="fa-regular fa-envelope"></i>mark@gmail.com</a>
+<a href=""><i class="fa-solid fa-phone"></i>03456789009</a>
+</div>
+
+<div class="social-icons">
+    <a href=""><i class="fa-brands fa-facebook"></i></a>
+    <a href=""><i class="fa-brands fa-instagram"></i></a>
+    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+</div>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><b><u>Perfume Master</u></b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Category
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Men's</a></li>
+            <li><a class="dropdown-item" href="#">Women's</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search products" aria-label="Search">
+        <button class="btn btn-warning" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/banner/banner 1.jpg" class="d-block w-100" alt="banner1">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/banner/banner 2.jfif" class="d-block w-100" alt="banner2">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/banner/banner 3.jpg" class="d-block w-100" alt="banner3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<div class="Products text-center p-5">
+  <b><u><i>FEATURED PRODUCTS</i></u></b>
+  <div class="display-products row justify-content-center p-5">
+
+<div class="card m-3" style="width: 15rem;">
+  <img src="./assets/products/products 1.webp" class="card-img-top" alt="product1">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text"><b>Rs.2200</b></p>
+    <a href="#" class="btn btn-warning">add to cart</a>
+  </div>
+</div>
+
+<div class="card m-3" style="width: 15rem;">
+  <img src="./assets/products/product 2.webp" class="card-img-top" alt="product2">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text"><b>Rs.2200</b></p>
+    <a href="#" class="btn btn-warning">add to cart</a>
+  </div>
+</div>
+
+<div class="card m-3" style="width: 15rem;">
+  <img src="./assets/products/product 3.webp" class="card-img-top" alt="product3">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text"><b>Rs.2200</b></p>
+    <a href="#" class="btn btn-warning">add to cart</a>
+  </div>
+</div>
+
+<div class="card m-3" style="width: 15rem;">
+  <img src="./assets/products/product 4.webp" class="card-img-top" alt="product4">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text"><b>Rs.2200</b></p>
+    <a href="#" class="btn btn-warning">add to cart</a>
+  </div>
+</div>
+
+
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning fw-bold">Perfume Master</h5>
+        <p class="text-secondary">
+          Discover premium perfumes and fragrances crafted to elevate your style and confidence.
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="text-warning">Shop</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Men</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Women</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="col-md-3 mb-4">
+        <h6 class="text-warning">Support</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-white text-decoration-none"> Category</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+          
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="col-md-3 mb-4">
+        <h6 class="text-warning">Follow Us</h6>
+        <div>
+          <a href="#" class="text-white me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-3 fs-5"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-white me-3 fs-5"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white fs-5"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <!-- Bottom -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-0 text-secondary">&copy; Design by MARK JOHN</p>
+      <div>
+        <a href="#" class="text-secondary me-3 text-decoration-none">Privacy Policy</a>
+        <a href="#" class="text-secondary text-decoration-none">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Font Awesome CDN () -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+
+
+
+
+    
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="./script.js"></script>
+</html>
